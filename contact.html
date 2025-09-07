@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Pakistan Independence Day</title>
+    <meta name="description" content="Get in touch with us about Pakistan's independence celebration and cultural heritage">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/Style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="fas fa-flag text-success me-2"></i>Pakistan Zindabad</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cities.html">Cities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="symbols.html">National Symbols</a></li>
+                    <li class="nav-item"><a class="nav-link" href="languages.html">Languages</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-5 mt-5 bg-success text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <h1 class="display-4 fw-bold mb-4">Contact Us</h1>
+                    <p class="lead">Get in touch with us to share your thoughts, suggestions, or learn more about Pakistan's rich heritage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="contact-form" data-aos="fade-up">
+                        <h2 class="fw-bold text-success mb-4 text-center">Send Us a Message</h2>
+                        <form id="contactForm" onsubmit="return validateContactForm()">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label fw-bold">Full Name <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label fw-bold">Email Address <span class="text-danger">*</span></label>
+                                    <input type="email" class="form-control" id="email" placeholder="Enter your email address" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="phone" class="form-label fw-bold">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone" placeholder="+92 (XXX) XXX-XXXX">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="subject" class="form-label fw-bold">Subject</label>
+                                    <select class="form-control" id="subject">
+                                        <option value="">Select a subject</option>
+                                        <option value="general">General Inquiry</option>
+                                        <option value="feedback">Feedback</option>
+                                        <option value="suggestion">Suggestion</option>
+                                        <option value="partnership">Partnership</option>
+                                        <option value="education">Educational Content</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="form-label fw-bold">Message <span class="text-danger">*</span></label>
+                                <textarea class="form-control" id="message" rows="6" placeholder="Write your message here..." required></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-success btn-lg">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5 text-success" data-aos="fade-up">Get in Touch</h2>
+            <div class="row">
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <div class="card-body p-4">
+                            <i class="fas fa-envelope fa-3x text-success mb-3"></i>
+                            <h5 class="fw-bold">Email Us</h5>
+                            <p class="text-muted mb-3">Send us an email and we'll respond within 24 hours.</p>
+                            <a href="mailto:info@pakistanzindabad.com" class="text-success fw-bold">info@pakistanzindabad.com</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <div class="card-body p-4">
+                            <i class="fas fa-phone fa-3x text-success mb-3"></i>
+                            <h5 class="fw-bold">Call Us</h5>
+                            <p class="text-muted mb-3">Available Monday to Friday, 9 AM to 6 PM PKT.</p>
+                            <a href="tel:+922112345678" class="text-success fw-bold">+92 (21) 123-4567</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <div class="card-body p-4">
+                            <i class="fas fa-map-marker-alt fa-3x text-success mb-3"></i>
+                            <h5 class="fw-bold">Visit Us</h5>
+                            <p class="text-muted mb-3">Come visit our office in the heart of Pakistan.</p>
+                            <p class="text-success fw-bold">Islamabad, Pakistan<br>Capital Territory</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5 text-success" data-aos="fade-up">Frequently Asked Questions</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item border-0 shadow-sm mb-3" data-aos="fade-up" data-aos-delay="100">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    What is the purpose of this website?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Our website celebrates Pakistan's Independence Day and serves as an educational resource about Pakistan's rich cultural heritage, history, and national identity. We aim to promote understanding and appreciation of Pakistan's journey to independence and its diverse cultural landscape.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item border-0 shadow-sm mb-3" data-aos="fade-up" data-aos-delay="200">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    How can I contribute content to the website?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We welcome contributions from educators, historians, and anyone passionate about Pakistan's heritage. Please contact us through the form above with your ideas, corrections, or additional content you'd like to share. All submissions are reviewed for accuracy and cultural sensitivity.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item border-0 shadow-sm mb-3" data-aos="fade-up" data-aos-delay="300">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Is the historical information accurate?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, all historical information is carefully researched and verified through multiple authoritative sources. We strive to present accurate, unbiased information about Pakistan's history and culture. If you notice any inaccuracies, please let us know immediately.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item border-0 shadow-sm mb-3" data-aos="fade-up" data-aos-delay="400">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Can I use this content for educational purposes?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely! This website is designed as an educational resource. Teachers, students, and researchers are encouraged to use our content for educational purposes. Please provide proper attribution when using our materials in presentations or publications.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="py-5 bg-success text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <h3 class="fw-bold mb-4">Connect With Us</h3>
+                    <p class="lead mb-4">Follow us on social media for updates, historical facts, and cultural celebrations.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/daniyalkarimi1995/" class="btn btn-outline-light btn-lg me-3 mb-3">
+                            <i class="fab fa-facebook fa-lg me-2"></i>Facebook
+                        </a>
+                        <a href="https://www.linkedin.com/in/daniyal-karimi-8272631b3/" class="btn btn-outline-light btn-lg me-3 mb-3">
+                            <i class="fab fa-linkedin fa-lg"></i> Linked In
+                        </a>
+                        <a href="https://www.instagram.com/daniyalkarimi1995/" class="btn btn-outline-light btn-lg me-3 mb-3">
+                            <i class="fab fa-instagram fa-lg me-2"></i>Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold text-success">Pakistan Zindabad</h5>
+                    <p>Celebrating the rich heritage and bright future of Pakistan.</p>
+                   <div class="social-links">
+                        <a href="https://www.facebook.com/daniyalkarimi1995/" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="https://www.linkedin.com/in/daniyal-karimi-8272631b3/" class="text-white me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+                        <a href="https://www.instagram.com/daniyalkarimi1995/" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="history.html" class="text-white-50">History</a></li>
+                        <li><a href="cities.html" class="text-white-50">Cities</a></li>
+                        <li><a href="symbols.html" class="text-white-50">National Symbols</a></li>
+                        <li><a href="language.html" class="text-white-50">Languages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold">Contact Info</h5>
+                    <p class="text-white-50"><i class="fas fa-envelope me-2"></i>info@pakistanzindabad.com</p>
+                    <p class="text-white-50"><i class="fas fa-phone me-2"></i>+92 320 1700500</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0 text-white-50">&copy; 2025 Pakistan Independence Day. All rights reserved.</p>
+                </div>
+                <div class="col-md-6">
+                    <p class="mb-0 text-end text-white-50">Made by <span>Daniyal Karimi WMA-358503</span> for Pakistan</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
